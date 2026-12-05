@@ -27,7 +27,7 @@
 
 **Context**
 
-ユーザーの依頼は「では次に進みましょう」です。前案件の完了報告で示した、残課題 68 件 ([261204-remediation-phase3-backlog.md](../past/261204-remediation-phase3-backlog.md)) を対策する継続案件として扱っています。
+ユーザーの依頼は「では次に進みましょう」です。前案件の完了報告で示した、残課題 68 件 ([261204-remediation-phase3-backlog.md](261204-remediation-phase3-backlog.md)) を対策する継続案件として扱っています。
 
 68 件は、前案件で転記した 65 件 (前案件の開始時に、`92139b7` のコードと照合済み) と、前案件の作業中に判明した BL-107〜BL-109 の 3 件です。前案件で変更したコード (`proc`、`jobs`、`tools` の `files.go`・`search.go`・`admin.go`、`channel` の `listen.go` など) は、65 件の多くとは重なりません。この環境 (開発機は Windows 11、Linux と macOS は GitHub Actions の CI で確認) で消化できるかどうかで分けると、次のとおりです。分類は、前案件の開始時の照合結果に基づく読解で、再現は確かめていません。
 
@@ -81,7 +81,7 @@
 
 **Context**
 
-前案件 ([261204-remediation-phase3-lightadr.md](../past/261204-remediation-phase3-lightadr.md)) では、次の 5 点を決めて、10 本の PR (#50〜#63) を進めました。
+前案件 ([261204-remediation-phase3-lightadr.md](261204-remediation-phase3-lightadr.md)) では、次の 5 点を決めて、10 本の PR (#50〜#63) を進めました。
 
 - 検証の方法 (LADR-002): 回帰テストを Go のテスト (スキルはシェルのテスト) として追加し、Linux と macOS での確認は CI の結果で行います。修正前の失敗は、テストだけを載せた一時的な draft PR で確かめます。CI で確認できない範囲は、この案件の残課題一覧に記録します。
 - ブランチとマージ (LADR-003): `main` から課題ごとにブランチを作り、課題ごとに 1 コミットとします。エージェントが、PR の作成、CI 成功後のマージ コミットでのマージ、ブランチの削除を行い、1 件ずつ順に進めます。

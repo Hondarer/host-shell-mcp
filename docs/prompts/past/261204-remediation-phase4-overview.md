@@ -4,7 +4,7 @@
 最終更新日時: 2026-12-05 00:56:06 JST
 最終更新エージェント: claude code / セッション ID: session_01KJc53UEPtP1wYgwi5Bc6WA
 稼働 OS: Windows
-上流文書: ../past/261204-remediation-phase3-backlog.md (対策元の残課題一覧)。削除されている場合があります。
+上流文書: 261204-remediation-phase3-backlog.md (対策元の残課題一覧)。削除されている場合があります。
 下流文書: 261204-remediation-phase4-discussion.md (検討用 Markdown)、261204-remediation-phase4-lightadr.md (簡易 ADR)、261204-remediation-phase4-design.md (最終仕様)、261204-remediation-phase4-backlog.md (残課題一覧)。削除されている場合があります。
 再開手順: このファイルを開いたエージェントは、作業の前に agree-before-implement スキルを読み込んでください。この文書と、ユーザーが編集した最新の検討用 Markdown を読み直し、作業 WBS の `← **CURRENT**` の項目から再開します。最終更新エージェントのセッション情報や稼働 OS・最終更新日時が参照可能であれば再開時のコンテキストや環境差分の把握に利用し、別エージェントや別環境・別 OS からの引き継ぎ、担当変更によりセッションが見つからない場合も異常とせず、文書の記載から継続してください。`← **CURRENT**` の項目は処理が中止された項目である場合があり、どこまで進んでいたかは文書だけでは分かりません。対象成果物の内容を確認して実施済みの範囲を特定してから、作業を再開してください。`← **CURRENT**` がなく、作業 WBS がすべて完了 (✅) であれば、この案件の合意フローは完了しています。
 -->
@@ -25,7 +25,7 @@
 
 ## 作業 WBS と進捗管理
 
-この案件の作業 WBS です。対策元は [261204-remediation-phase3-backlog.md](../past/261204-remediation-phase3-backlog.md) です。対策する課題の範囲は [Q-001](261204-remediation-phase4-discussion.md#q-001-今回の案件で対策する課題の範囲) の回答で確定するため、フェーズ 4 の項目は、最終仕様の「課題の順序」に従って課題ごとに具体化しました。各課題の完了時に、対策元の該当項目を対応済みに更新します。小項目 1 件ごとに、着手直前 (🔄 への更新と `← **CURRENT**` の付け替え) と完了直後 (✅ への更新と親項目の状態の再判定) に更新します。
+この案件の作業 WBS です。対策元は [261204-remediation-phase3-backlog.md](261204-remediation-phase3-backlog.md) です。対策する課題の範囲は [Q-001](261204-remediation-phase4-discussion.md#q-001-今回の案件で対策する課題の範囲) の回答で確定するため、フェーズ 4 の項目は、最終仕様の「課題の順序」に従って課題ごとに具体化しました。各課題の完了時に、対策元の該当項目を対応済みに更新します。小項目 1 件ごとに、着手直前 (🔄 への更新と `← **CURRENT**` の付け替え) と完了直後 (✅ への更新と親項目の状態の再判定) に更新します。
 
 凡例: ⏸️ 未着手、🔄 実施中、🚫 ブロック中、⚠️ 要注意、✅ 完了。現在取り組んでいる項目の末尾に `← **CURRENT**` を付けます。
 
@@ -72,8 +72,8 @@
 
 参照資料と版:
 
-- [261204-remediation-phase3-backlog.md](../past/261204-remediation-phase3-backlog.md): 68 件 (前案件から転記した 65 件と BL-107〜BL-109)。容認した限界 4 件は課題ではないため対象外です。
-- [261204-remediation-phase3-lightadr.md](../past/261204-remediation-phase3-lightadr.md): 前案件の進め方の決定 (LADR-002〜LADR-006)。
+- [261204-remediation-phase3-backlog.md](261204-remediation-phase3-backlog.md): 68 件 (前案件から転記した 65 件と BL-107〜BL-109)。容認した限界 4 件は課題ではないため対象外です。
+- [261204-remediation-phase3-lightadr.md](261204-remediation-phase3-lightadr.md): 前案件の進め方の決定 (LADR-002〜LADR-006)。
 - `main` のコミット `60a90bd` (PR #65 のマージ後)。
 - `AGENTS.md`: 文字コード (UTF-8、BOM なし、LF)、ビルド出力、文書規約。日本語版を先に編集し、同じコミットで英語版へ反映します。
 
@@ -157,7 +157,7 @@
 
 ## 反映と検証の記録
 
-課題ごとの反映先と検証の結果です。課題の詳細な対処は、対策元の一覧 ([261204-remediation-phase3-backlog.md](../past/261204-remediation-phase3-backlog.md)) の各項目の「継続作業での経緯と対処」に記録しています。
+課題ごとの反映先と検証の結果です。課題の詳細な対処は、対策元の一覧 ([261204-remediation-phase3-backlog.md](261204-remediation-phase3-backlog.md)) の各項目の「継続作業での経緯と対処」に記録しています。
 
 | 課題 | PR とマージ コミット | 検証 |
 | --- | --- | --- |

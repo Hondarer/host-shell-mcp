@@ -4,7 +4,7 @@
 最終更新日時: 2026-12-04 17:38:31 JST
 最終更新エージェント: claude code / セッション ID: session_01KJc53UEPtP1wYgwi5Bc6WA
 稼働 OS: Windows
-上流文書: 261204-remediation-phase4-overview.md (全体管理文書)、261204-remediation-phase4-discussion.md (検討用 Markdown)、261204-remediation-phase4-lightadr.md (簡易 ADR)、../past/261204-remediation-phase3-backlog.md (対策元の残課題一覧)。いずれも削除されている場合があります。
+上流文書: 261204-remediation-phase4-overview.md (全体管理文書)、261204-remediation-phase4-discussion.md (検討用 Markdown)、261204-remediation-phase4-lightadr.md (簡易 ADR)、261204-remediation-phase3-backlog.md (対策元の残課題一覧)。いずれも削除されている場合があります。
 下流文書: 261204-remediation-phase4-backlog.md (この案件の残課題一覧)。未作成の場合や、削除されている場合があります。
 再開手順: このファイルを開いたエージェントは、作業の前に agree-before-implement スキルを読み込んでください。全体管理文書の作業 WBS の `← **CURRENT**` の項目から再開します。この最終仕様は、第 2 ゲートで承認を受けるまで、対象成果物の変更の根拠にしないでください。承認後は、「作業の進め方」の順序と、各課題の仕様に従って実施します。最終更新エージェントのセッション情報や稼働 OS・最終更新日時が参照可能であれば再開時のコンテキストや環境差分の把握に利用し、別エージェントや別環境・別 OS からの引き継ぎ、担当変更によりセッションが見つからない場合も異常とせず、文書の記載から継続してください。
 -->
